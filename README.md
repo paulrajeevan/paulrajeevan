@@ -78,8 +78,8 @@ I'm **Paul Rajeevan Nimalarajah** — an ICT Educator, Full-Stack Developer, and
 
   <br /><br />
 
-  <!-- Activity Graph -->
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=paulrajeevan&bg_color=0f172a&color=cbd5e1&line=6366f1&point=38bdf8&area=true&area_color=4f46e5&hide_border=true&custom_title=Paul%20Rajeevan's%20Contribution%20Graph" alt="Contribution Activity Graph" />
+  <!-- Activity Graph (self-hosted animated SVG updated daily) -->
+  <img width="100%" src="https://raw.githubusercontent.com/paulrajeevan/paulrajeevan/output/activity-graph.svg" alt="Contribution Activity Graph" />
 </div>
 
 ---
